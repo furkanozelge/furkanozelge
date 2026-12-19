@@ -26,9 +26,8 @@ Before that I was a working student at Siemens Healthineers, and I hold a B.Sc. 
 | --- | --- | --- |
 | **[Echo Loop](https://github.com/furkanozelge/echo)** | Mobile puzzle game where each run is recorded and replayed as an "Echo" you have to cooperate with. 200 hand-authored levels, deterministic tick engine, automated solvability checks. | Godot 4 · GDScript · Python |
 | **[BiriApp](https://github.com/furkanozelge/biriapp)** | Social events app: browse countries and cities, create and join events, chat with other attendees. | React Native · TypeScript · Express · MongoDB |
-| **[ShopVibes](https://github.com/furkanozelge/shopvibes-backend)** | E-commerce REST API with JWT auth, plus a React landing page. | Java 17 · Spring Boot 3 · Spring Security · MongoDB |
+| **[ShopVibes](https://github.com/furkanozelge/shopvibes-backend)** | E-commerce platform: REST API with JWT auth, plus a [React landing page and seller panel](https://github.com/furkanozelge/shopvibes-landing). | Java 17 · Spring Boot 3 · Spring Security · MongoDB · React |
 | **[StableAI](https://github.com/furkanozelge/stableai)** | Web client for Stable Diffusion: text-to-image, image-to-image and style transfer. | Next.js · Chakra UI |
-| **[index.as web app](https://github.com/furkanozelge/web3-web-app)** | Front end of a Web3 content-indexing and discovery product. | Next.js · TypeScript · Docker · CI |
 | **[ozelge.dev](https://github.com/furkanozelge/ozelge)** | Personal site. | Nuxt 3 · Vue · SCSS |
 
 ## Tools I use
